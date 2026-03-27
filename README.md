@@ -1,4 +1,14 @@
-## Hi there 👋
+## Hi Bro,What's up?
+I'm Philippe Garandy
+
+First of all:
+  My english is not so good! Ok?
+let's go
+- I'm graduated in Systems Engineering at UFMG.
+- Posgraduate student in Big Data and Data Science.
+- I'm currently working at Belo Horizonte city hall.
+- 🔭 I’m currently working on my personal projects that's create a app to automate the feeding of my animals end control the irrigation in my parents ground.To this i developing a app mobile, a aplication server and any devices IoT's.
+- 🌱 I’m currently learning kotlin, java, Microsoft Power automate, Google AppSheet.
 
 <!--
 **philippgm/philippgm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
